@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle, #111, #000);
+    color: white;
+    overflow: hidden;
+    transition: 0.5s;
+}
+
+header, footer {
+    text-align: center;
+    padding: 10px;
+}
+
+#menu {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    background: #111;
+    color: cyan;
+    border: 1px solid cyan;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: cyan;
+    color: black;
+}
+
+#hud {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+
+#hpContainer {
+    width: 200px;
+    height: 20px;
+    border: 1px solid white;
+}
+
+#hpBar {
+    height: 100%;
+    width: 100%;
+    background: lime;
+    transition: width 0.3s, background 0.3s;
+}
+
+canvas {
+    display: block;
+    filter: brightness(1.1) drop-shadow(0 0 10px cyan);
+}
+
+.hidden {
+    display: none;
+}
+
+.neon-mode {
+    filter: hue-rotate(180deg) brightness(1.3);
+}
+
+.flash {
+    animation: flashScreen 0.3s;
+}
+
+@keyframes flashScreen {
+    0% { background: red; }
+    100% { background: black; }
+}

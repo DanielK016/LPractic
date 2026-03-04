@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Arena Survival</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>⚡ Cyber Arena Survival</h1>
+</header>
+
+<main>
+    <section id="menu">
+        <button id="startBtn">START</button>
+        <button id="restartBtn">RESTART</button>
+        <button id="instructionsBtn">INSTRUCȚIUNI</button>
+        <button id="modeToggle">Dark / Neon Mode</button>
+        <div id="instructions" class="hidden">
+            <p>Mișcare: WASD / Săgeți</p>
+            <p>Trage: CLICK</p>
+            <p>Pauză: P</p>
+        </div>
+    </section>
+
+    <section id="hud">
+        <div>Scor: <span id="score">0</span></div>
+        <div>High Score: <span id="highScore">0</span></div>
+        <div>FPS: <span id="fps">0</span></div>
+        <div id="hpContainer">
+            <div id="hpBar"></div>
+        </div>
+        <div id="timer">Time: 0</div>
+    </section>
+
+    <section>
+        <canvas id="gameCanvas"></canvas>
+    </section>
+</main>
+
+<footer>
+    <p>Cyber Arena Survival © 2026</p>
+</footer>
+
+<script src="game.js"></script>
+</body>
+</html>
